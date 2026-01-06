@@ -1,0 +1,13 @@
+{
+  "appId": "com.example.app",
+  "appName": "capacitor-systembar-style-issue",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    },
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}
